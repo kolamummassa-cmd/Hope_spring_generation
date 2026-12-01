@@ -2291,8 +2291,8 @@ i.bi {
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
+  color: transparent !important;
   display: inline-block;
-  font-size: 0 !important;
   height: 1em;
   vertical-align: middle;
   width: 1em;
