@@ -2283,3 +2283,55 @@ section,
     text-align: center;
   }
 }
+
+/*--------------------------------------------------------------
+# Icons8 Fluency icon treatment
+--------------------------------------------------------------*/
+i.bi {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+  font-size: 0 !important;
+  height: 1em;
+  vertical-align: middle;
+  width: 1em;
+}
+
+i.bi-people,
+i.bi-person-heart { background-image: url("https://img.icons8.com/fluency/96/people-working-together.png"); }
+i.bi-compass { background-image: url("https://img.icons8.com/fluency/96/compass.png"); }
+i.bi-heart-pulse,
+i.bi-heart-fill { background-image: url("https://img.icons8.com/fluency/96/charity.png"); }
+i.bi-eye-fill { background-image: url("https://img.icons8.com/fluency/96/visible.png"); }
+i.bi-bullseye { background-image: url("https://img.icons8.com/fluency/96/target.png"); }
+i.bi-geo-alt { background-image: url("https://img.icons8.com/fluency/96/location.png"); }
+i.bi-calendar-check { background-image: url("https://img.icons8.com/fluency/96/calendar.png"); }
+i.bi-graph-up-arrow { background-image: url("https://img.icons8.com/fluency/96/positive-dynamic.png"); }
+i.bi-book { background-image: url("https://img.icons8.com/fluency/96/book.png"); }
+i.bi-shield-check { background-image: url("https://img.icons8.com/fluency/96/security-shield-green.png"); }
+i.bi-peace { background-image: url("https://img.icons8.com/fluency/96/dove.png"); }
+i.bi-diagram-3 { background-image: url("https://img.icons8.com/fluency/96/organization.png"); }
+
+i.bi-facebook { background-image: url("https://img.icons8.com/color/96/facebook-new.png"); }
+i.bi-instagram { background-image: url("https://img.icons8.com/color/96/instagram-new--v1.png"); }
+i.bi-linkedin { background-image: url("https://img.icons8.com/color/96/linkedin.png"); }
+
+i.bi-list { background-image: url("https://img.icons8.com/fluency/96/menu.png"); height: 28px; width: 28px; }
+i.bi-chevron-down { background-image: url("https://img.icons8.com/fluency/96/chevron-down.png"); height: 15px; width: 15px; }
+i.bi-chevron-right { background-image: url("https://img.icons8.com/fluency/96/chevron-right.png"); height: 14px; width: 14px; }
+i.bi-arrow-right { background-image: url("https://img.icons8.com/fluency/96/long-arrow-right.png"); height: 17px; width: 17px; }
+i.bi-arrow-up-short { background-image: url("https://img.icons8.com/fluency/96/up.png"); height: 22px; width: 22px; }
+i.bi-arrow-up-right { background-image: url("https://img.icons8.com/fluency/96/external-link.png"); height: 15px; width: 15px; }
+i.bi-info-circle { background-image: url("https://img.icons8.com/fluency/96/information.png"); height: 15px; width: 15px; }
+
+.footer .icons8-credit {
+  color: rgba(255, 255, 255, .55);
+  display: inline-block;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.footer .icons8-credit:hover {
+  color: #fff;
+}
